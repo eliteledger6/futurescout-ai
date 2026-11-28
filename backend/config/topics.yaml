@@ -757,3 +757,11 @@ topics:
   evidence:
   - https://openalex.org/W7211941913
   added_on: '2026-11-28'
+- name: otfs modulation
+  sector: space_comms
+  terms:
+  - otfs modulation
+  found_by: science agent
+  evidence:
+  - https://openalex.org/W7226009599
+  added_on: '2026-11-28'
