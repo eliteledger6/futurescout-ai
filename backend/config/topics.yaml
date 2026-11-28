@@ -749,3 +749,11 @@ topics:
   - https://openalex.org/W7236689101
   - https://openalex.org/W7170189779
   added_on: '2026-11-27'
+- name: monolithic 3d integration
+  sector: semiconductors
+  terms:
+  - monolithic 3d integration
+  found_by: science agent
+  evidence:
+  - https://openalex.org/W7211941913
+  added_on: '2026-11-28'
