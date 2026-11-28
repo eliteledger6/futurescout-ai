@@ -2512,49 +2512,8 @@
       "chain": null
     }
   ],
-  "updated_at": "2026-11-28T18:07:15.152178Z",
+  "updated_at": "2026-11-28T19:07:22.590693Z",
   "checks": [
-    {
-      "id": "d9fac30c6a",
-      "at": "2026-11-24T15:18:49.940416Z",
-      "mode": "shadow",
-      "triggers": [
-        {
-          "kind": "price_drop",
-          "ticker": "MRVL",
-          "topic": "",
-          "detail": "MRVL (held) is at $132.86 now, -8.8% since you last looked ($145.63 on 2026-11-23T23:13 UTC); bought at $148.14, now -10.3%"
-        }
-      ],
-      "action": "hold",
-      "ticker": "",
-      "usd": 0.0,
-      "summary": "I cannot add to MRVL: it has already had 2 adds, the maximum allowed. Its quote of $135.06 is also 6.7% below a day-old close and carries a 1.63% cost. I will not sell, because the evidence does not explain the fall, and selling into an unexplained drop is against the rules. The HBM report is only moderately confident (49.6%), so it gives no strong reason to add or cut anyway. Keeping the $6,550 in cash is fine, because no candidate has evidence that is both stronger and more confident than what I already hold.",
-      "what_changed": "MRVL is at $132.86, down 8.8% since the last look and 10.3% below its $148.14 cost. The only HBM report (dated 2026-11-10, verdict strong, 49.6% confidence) has no finding about Marvell that explains this fall. INTC ($55.32, -6.2%) and NVDA ($154.09, -6.9%) also fell, MSFT is at $497.41 and META at $597.76, but none of the evidence covers these moves.",
-      "proposal_id": "3193566a0e",
-      "model": "claude_opus_5_5",
-      "cost_usd": 0.066368,
-      "notes": [],
-      "sha256": "7575c97042dd90618ddd16dcee5a619645eb02a978e5b48cb191999de7046e6a",
-      "correction": null
-    },
-    {
-      "id": "fcf44f11ff",
-      "at": "2026-11-24T15:19:13.837110Z",
-      "mode": "live",
-      "triggers": [],
-      "action": "none",
-      "ticker": "",
-      "usd": 0.0,
-      "summary": "No trigger: no new report, no sharp move, no review due. The agent was not called.",
-      "what_changed": "",
-      "proposal_id": null,
-      "model": null,
-      "cost_usd": 0.0,
-      "notes": [],
-      "sha256": "ed9155a37710397c71830ab0aa960253fe083c9144c7e2d661cba7348e2bd57d",
-      "correction": null
-    },
     {
       "id": "6bd8bbb188",
       "at": "2026-11-24T16:19:32.330286Z",
@@ -6027,6 +5986,40 @@
       "notes": [],
       "sha256": "de2a8dadbedd94946110b4ae82c5377c9330bd560e9e8ecee488987bb0d4eda6",
       "correction": null
+    },
+    {
+      "id": "467a5aa0b3",
+      "at": "2026-11-28T19:07:20.360343Z",
+      "mode": "shadow",
+      "triggers": [],
+      "action": "none",
+      "ticker": "",
+      "usd": 0.0,
+      "summary": "No trigger: no new report, no sharp move, no review due. The agent was not called.",
+      "what_changed": "",
+      "proposal_id": null,
+      "model": null,
+      "cost_usd": 0.0,
+      "notes": [],
+      "sha256": "835a0f313dbe4f7250771579f34fc4aad5032ab1f65ba16c57a1c47eb2111c5e",
+      "correction": null
+    },
+    {
+      "id": "0996b40abe",
+      "at": "2026-11-28T19:07:22.508725Z",
+      "mode": "live",
+      "triggers": [],
+      "action": "none",
+      "ticker": "",
+      "usd": 0.0,
+      "summary": "No trigger: no new report, no sharp move, no review due. The agent was not called.",
+      "what_changed": "",
+      "proposal_id": null,
+      "model": null,
+      "cost_usd": 0.0,
+      "notes": [],
+      "sha256": "6d370e61c56818c4b24a91261e4913de58977b31b54fd69bf8db54aa0a5f7c50",
+      "correction": null
     }
   ],
   "seen_runs": {
@@ -6062,26 +6055,26 @@
   },
   "holding_prices": {
     "INTC": {
-      "price": 56.485,
-      "at": "2026-11-28T18:07:12.958970+00:00",
+      "price": 56.635,
+      "at": "2026-11-28T19:07:20.360343+00:00",
       "cost_per_share": 59.2103,
-      "gain_pct": -4.6,
+      "gain_pct": -4.35,
       "seen_price": 57.2,
       "seen_at": "2026-11-28T03:03:48.456116+00:00",
-      "since_seen_pct": -1.25
+      "since_seen_pct": -0.99
     },
     "live:INTC": {
-      "price": 56.485,
-      "at": "2026-11-28T18:07:15.077641+00:00",
+      "price": 56.635,
+      "at": "2026-11-28T19:07:22.508725+00:00",
       "cost_per_share": 59.2948,
-      "gain_pct": -4.74,
+      "gain_pct": -4.49,
       "seen_price": 57.2,
       "seen_at": "2026-11-28T03:04:14.070634+00:00",
-      "since_seen_pct": -1.25
+      "since_seen_pct": -0.99
     },
     "MSFT": {
-      "price": 496.4884,
-      "at": "2026-11-28T18:07:12.958970+00:00",
+      "price": 496.4934,
+      "at": "2026-11-28T19:07:20.360343+00:00",
       "cost_per_share": 526.4959,
       "gain_pct": -5.7,
       "seen_price": 499.8218,
@@ -6089,43 +6082,43 @@
       "since_seen_pct": -0.67
     },
     "META": {
-      "price": 625.3679,
-      "at": "2026-11-28T18:07:12.958970+00:00",
+      "price": 625.8141,
+      "at": "2026-11-28T19:07:20.360343+00:00",
       "cost_per_share": 633.9964,
-      "gain_pct": -1.36,
+      "gain_pct": -1.29,
       "seen_price": 630.2767,
       "seen_at": "2026-11-28T03:03:48.456116+00:00",
-      "since_seen_pct": -0.78
+      "since_seen_pct": -0.71
     },
     "MRVL": {
-      "price": 139.7685,
-      "at": "2026-11-28T18:07:12.958970+00:00",
+      "price": 140.4345,
+      "at": "2026-11-28T19:07:20.360343+00:00",
       "cost_per_share": 148.1438,
-      "gain_pct": -5.65,
+      "gain_pct": -5.2,
       "seen_price": 140.9955,
       "seen_at": "2026-11-28T03:03:48.456116+00:00",
-      "since_seen_pct": -0.87
+      "since_seen_pct": -0.4
     },
     "NVDA": {
-      "price": 148.0786,
-      "at": "2026-11-28T18:07:12.958970+00:00",
+      "price": 148.6796,
+      "at": "2026-11-28T19:07:20.360343+00:00",
       "cost_per_share": 160.7475,
-      "gain_pct": -7.88,
+      "gain_pct": -7.51,
       "seen_price": 149.5811,
       "seen_at": "2026-11-28T03:03:48.456116+00:00",
-      "since_seen_pct": -1.0
+      "since_seen_pct": -0.6
     }
   },
-  "last_check_at": "2026-11-28T18:07:12.958970Z",
-  "last_live_check_at": "2026-11-28T18:07:15.077641Z",
+  "last_check_at": "2026-11-28T19:07:20.360343Z",
+  "last_live_check_at": "2026-11-28T19:07:22.508725Z",
   "last_review_at": "2026-11-28T03:03:48.456116Z",
   "last_live_review_at": "2026-11-28T03:04:14.070634Z",
   "private_near": 3.0266,
-  "private_checked_at": "2026-11-28T18:07:15.066684Z",
+  "private_checked_at": "2026-11-28T19:07:22.501043Z",
   "last_values": {
     "INTCon": {
-      "usd": 41.75,
-      "at": "2026-11-28T18:07:10.879019+00:00"
+      "usd": 41.86,
+      "at": "2026-11-28T19:07:18.250763+00:00"
     }
   },
   "hidden": []
