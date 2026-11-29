@@ -23,7 +23,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-11-28T10:25:18.752797Z",
+        "checked_at": "2026-11-29T10:26:58.857926Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -44,7 +44,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-11-28T10:25:21.175178Z",
+        "checked_at": "2026-11-29T10:27:01.612586Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -139,7 +139,7 @@
   "benchmark": "SPY",
   "benchmark_start_close": 716.7,
   "benchmark_start_date": "2026-11-25",
-  "updated_at": "2026-11-28T10:25:14.947094Z",
+  "updated_at": "2026-11-29T10:26:55.336418Z",
   "notes": [
     "Simulation: pretend money, real closing prices. No money moves; nothing is traded.",
     "Basket and decisions are computed by code from the latest sealed report; each decision carries its own fingerprint (the report it is based on is sealed on NEAR).",

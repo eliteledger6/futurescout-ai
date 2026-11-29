@@ -23,7 +23,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-11-28T10:25:45.562467Z",
+        "checked_at": "2026-11-29T10:27:25.312790Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -43,18 +43,18 @@
         "symbol": "MRVLon",
         "asset_id": "nep141:bnb-0x1501ec83ffef405b4331cc4f73277a40fb0c627d.omdep.near",
         "blockchain": "BNB Chain",
-        "token_price_usd": 141.2549,
-        "checked_at": "2026-11-28T10:25:45.562868Z",
+        "token_price_usd": 141.1189,
+        "checked_at": "2026-11-29T10:27:25.313158Z",
         "note": "listed in the NEAR Intents list of tokenized stocks; the price implied by a dry-run quote matches the stock"
       },
       "quote": {
-        "amount_in_usd": 3126.51,
-        "amount_out_usd": 3114.09,
-        "amount_out": "22.134386232998894277",
-        "cost_pct": 0.397,
+        "amount_in_usd": 3126.56,
+        "amount_out_usd": 3113.13,
+        "amount_out": "22.153602680862811588",
+        "cost_pct": 0.43,
         "time_estimate_s": 12.0,
-        "quoted_at": "2026-11-28T10:25:46.230115Z",
-        "correlation_id": "13f9cb96-ca87-4ffe-ae8c-d4f6570efc08",
+        "quoted_at": "2026-11-29T10:27:25.978742Z",
+        "correlation_id": "994bf2cb-3d72-4c00-b78c-ef831d89c9d3",
         "error": null
       }
     },
@@ -73,18 +73,18 @@
         "symbol": "INTCon",
         "asset_id": "nep141:bnb-0xa528caaa2f96090e379d43f90834c75df54d6e74.omdep.near",
         "blockchain": "BNB Chain",
-        "token_price_usd": 57.3632,
-        "checked_at": "2026-11-28T10:25:46.889180Z",
+        "token_price_usd": 57.1781,
+        "checked_at": "2026-11-29T10:27:26.645769Z",
         "note": "listed in the NEAR Intents list of tokenized stocks; the price implied by a dry-run quote matches the stock"
       },
       "quote": {
-        "amount_in_usd": 3342.2,
-        "amount_out_usd": 3323.16,
-        "amount_out": "58.26524483735871088",
-        "cost_pct": 0.57,
+        "amount_in_usd": 3342.25,
+        "amount_out_usd": 3321.6,
+        "amount_out": "58.45320411451677366",
+        "cost_pct": 0.618,
         "time_estimate_s": 12.0,
-        "quoted_at": "2026-11-28T10:25:47.543055Z",
-        "correlation_id": "aeb6e7c7-50d6-425a-a8d4-11a7ce409ed5",
+        "quoted_at": "2026-11-29T10:27:27.298633Z",
+        "correlation_id": "d3e4dd79-b3e5-4e8a-af3f-6d87cfc4d166",
         "error": null
       }
     }
@@ -924,6 +924,37 @@
       "value_before_usd": 9928.02,
       "sha256": "9d354819c0df3ae2784f6f32191dc81ff4594d390b06b299492c6c8dd2d7c192",
       "chain": null
+    },
+    {
+      "at": "2026-11-29T10:26:55.336418Z",
+      "run_id": "6777f9ef-2e58-4355-bf72-bd49b0677d89",
+      "report_date": "2026-11-10",
+      "band": "building",
+      "score": 67.8,
+      "previous_score": 67.8,
+      "confidence_pct": 37.9,
+      "target_invested_pct": 100.0,
+      "tier_targets_usd": {
+        "low": 6618.68,
+        "medium": 3309.34
+      },
+      "staged_tiers": [],
+      "waiting_for_price": [
+        "MU",
+        "SNDK"
+      ],
+      "trades": [],
+      "reasons": [
+        "Why now: price review: 2 company(ies) were waiting for a daily close.",
+        "Verdict band 'building' (score 67.8), confidence 38%. Owner rule: every paper fund is fully invested, so all of the fund goes into the basket.",
+        "Left out for now, no daily close yet (free price plan: 25 lookups a day): MU, SNDK. Reviewed again after the next price update.",
+        "No priced company in the high-risk tier; its share goes to the other tiers.",
+        "No trade: the fund is already close to its targets.",
+        "Each trade pays an assumed 0.3% cost; fills at the latest daily close on or before 2026-11-29."
+      ],
+      "value_before_usd": 9928.02,
+      "sha256": "75149771d21c2b14e18d17cd436fd0efb9b04c1300277c70d0c1e82b58f3eae1",
+      "chain": null
     }
   ],
   "history": [
@@ -1006,7 +1037,7 @@
   "benchmark": "SPY",
   "benchmark_start_close": 735.29,
   "benchmark_start_date": "2026-11-06",
-  "updated_at": "2026-11-28T10:25:14.947094Z",
+  "updated_at": "2026-11-29T10:26:55.336418Z",
   "notes": [
     "Simulation: pretend money, real closing prices. No money moves; nothing is traded.",
     "Basket and decisions are computed by code from the latest sealed report; each decision is fingerprinted on NEAR testnet so it cannot be changed afterwards.",
