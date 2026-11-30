@@ -781,3 +781,11 @@ topics:
   evidence:
   - https://openalex.org/W7239589057
   added_on: '2026-11-30'
+- name: integrated sensing and communications
+  sector: space_comms
+  terms:
+  - integrated sensing and communications
+  found_by: science agent
+  evidence:
+  - https://openalex.org/W7240212580
+  added_on: '2026-11-30'
