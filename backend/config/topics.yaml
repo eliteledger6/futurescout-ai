@@ -773,3 +773,11 @@ topics:
   evidence:
   - https://openalex.org/W7213874128
   added_on: '2026-11-30'
+- name: neuro-symbolic ai
+  sector: ai_software
+  terms:
+  - neuro-symbolic ai
+  found_by: science agent
+  evidence:
+  - https://openalex.org/W7239589057
+  added_on: '2026-11-30'
