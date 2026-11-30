@@ -765,3 +765,11 @@ topics:
   evidence:
   - https://openalex.org/W7226009599
   added_on: '2026-11-28'
+- name: fan-out wafer level packaging
+  sector: semiconductors
+  terms:
+  - fan-out wafer level packaging
+  found_by: science agent
+  evidence:
+  - https://openalex.org/W7213874128
+  added_on: '2026-11-30'
