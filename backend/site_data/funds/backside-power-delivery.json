@@ -22,18 +22,18 @@
         "symbol": "INTCon",
         "asset_id": "nep141:bnb-0xa528caaa2f96090e379d43f90834c75df54d6e74.omdep.near",
         "blockchain": "BNB Chain",
-        "token_price_usd": 57.1807,
-        "checked_at": "2026-11-29T10:27:22.662351Z",
+        "token_price_usd": 58.9306,
+        "checked_at": "2026-11-30T10:29:02.832932Z",
         "note": "listed in the NEAR Intents list of tokenized stocks; the price implied by a dry-run quote matches the stock"
       },
       "quote": {
-        "amount_in_usd": 1505.38,
-        "amount_out_usd": 1496.08,
-        "amount_out": "26.32782021007394632",
-        "cost_pct": 0.618,
+        "amount_in_usd": 1505.07,
+        "amount_out_usd": 1494.09,
+        "amount_out": "25.537770611746900145",
+        "cost_pct": 0.73,
         "time_estimate_s": 12.0,
-        "quoted_at": "2026-11-29T10:27:23.326079Z",
-        "correlation_id": "0247f3e3-4138-477a-bb88-d89ec0395622",
+        "quoted_at": "2026-11-30T10:29:03.484373Z",
+        "correlation_id": "f342a79e-cc77-479e-890d-ae604f95e393",
         "error": null
       }
     },
@@ -53,7 +53,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-11-29T10:27:23.992498Z",
+        "checked_at": "2026-11-30T10:29:04.158018Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -74,7 +74,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-11-29T10:27:23.992758Z",
+        "checked_at": "2026-11-30T10:29:04.158334Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -95,7 +95,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-11-29T10:27:23.993007Z",
+        "checked_at": "2026-11-30T10:29:04.158592Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -116,7 +116,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-11-29T10:27:23.993215Z",
+        "checked_at": "2026-11-30T10:29:04.158758Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -137,7 +137,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-11-29T10:27:23.993430Z",
+        "checked_at": "2026-11-30T10:29:04.158918Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -157,18 +157,18 @@
         "symbol": "NVDAon",
         "asset_id": "nep141:bnb-0xa9ee28c80f960b889dfbd1902055218cba016f75.omdep.near",
         "blockchain": "BNB Chain",
-        "token_price_usd": 149.7129,
-        "checked_at": "2026-11-29T10:27:23.993602Z",
+        "token_price_usd": 150.3298,
+        "checked_at": "2026-11-30T10:29:04.159184Z",
         "note": "listed in the NEAR Intents list of tokenized stocks; the price implied by a dry-run quote matches the stock"
       },
       "quote": {
-        "amount_in_usd": 1358.43,
-        "amount_out_usd": 1353.08,
-        "amount_out": "9.074377273764481224",
-        "cost_pct": 0.394,
-        "time_estimate_s": 10.0,
-        "quoted_at": "2026-11-29T10:27:24.649320Z",
-        "correlation_id": "e5c05708-ee55-46e6-844f-a252db7baa4e",
+        "amount_in_usd": 1358.16,
+        "amount_out_usd": 1349.68,
+        "amount_out": "9.033832833486670192",
+        "cost_pct": 0.624,
+        "time_estimate_s": 12.0,
+        "quoted_at": "2026-11-30T10:29:04.821144Z",
+        "correlation_id": "2b96cd93-faef-4e65-bba6-0cbcb6faa4b0",
         "error": null
       }
     },
@@ -188,7 +188,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-11-29T10:27:25.304095Z",
+        "checked_at": "2026-11-30T10:29:05.468378Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -592,7 +592,7 @@
   "benchmark": "SPY",
   "benchmark_start_close": 735.29,
   "benchmark_start_date": "2026-11-06",
-  "updated_at": "2026-11-29T10:26:55.336418Z",
+  "updated_at": "2026-11-30T10:28:35.658871Z",
   "notes": [
     "Simulation: pretend money, real closing prices. No money moves; nothing is traded.",
     "Basket and decisions are computed by code from the latest sealed report; each decision is fingerprinted on NEAR testnet so it cannot be changed afterwards.",

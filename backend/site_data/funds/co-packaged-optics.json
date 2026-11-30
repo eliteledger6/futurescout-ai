@@ -22,18 +22,18 @@
         "symbol": "INTCon",
         "asset_id": "nep141:bnb-0xa528caaa2f96090e379d43f90834c75df54d6e74.omdep.near",
         "blockchain": "BNB Chain",
-        "token_price_usd": 57.1805,
-        "checked_at": "2026-11-29T10:27:16.219358Z",
+        "token_price_usd": 58.9199,
+        "checked_at": "2026-11-30T10:28:56.453116Z",
         "note": "listed in the NEAR Intents list of tokenized stocks; the price implied by a dry-run quote matches the stock"
       },
       "quote": {
-        "amount_in_usd": 6545.7,
-        "amount_out_usd": 6505.35,
-        "amount_out": "114.480459728681957516",
-        "cost_pct": 0.616,
+        "amount_in_usd": 6544.33,
+        "amount_out_usd": 6498.37,
+        "amount_out": "111.064207799634980354",
+        "cost_pct": 0.702,
         "time_estimate_s": 12.0,
-        "quoted_at": "2026-11-29T10:27:16.863472Z",
-        "correlation_id": "94d45a64-cffb-4b33-9201-7916dd934d8e",
+        "quoted_at": "2026-11-30T10:28:57.109840Z",
+        "correlation_id": "151797be-714b-4e66-b5b9-28b806318305",
         "error": null
       }
     },
@@ -53,7 +53,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-11-29T10:27:17.526964Z",
+        "checked_at": "2026-11-30T10:28:57.773768Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -74,7 +74,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-11-29T10:27:17.527302Z",
+        "checked_at": "2026-11-30T10:28:57.774086Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -575,7 +575,7 @@
   "benchmark": "SPY",
   "benchmark_start_close": 735.29,
   "benchmark_start_date": "2026-11-06",
-  "updated_at": "2026-11-29T10:26:55.336418Z",
+  "updated_at": "2026-11-30T10:28:35.658871Z",
   "notes": [
     "Simulation: pretend money, real closing prices. No money moves; nothing is traded.",
     "Basket and decisions are computed by code from the latest sealed report; each decision is fingerprinted on NEAR testnet so it cannot be changed afterwards.",

@@ -22,18 +22,18 @@
         "symbol": "NVDAon",
         "asset_id": "nep141:bnb-0xa9ee28c80f960b889dfbd1902055218cba016f75.omdep.near",
         "blockchain": "BNB Chain",
-        "token_price_usd": 149.7351,
-        "checked_at": "2026-11-29T10:27:18.960200Z",
+        "token_price_usd": 150.2933,
+        "checked_at": "2026-11-30T10:28:59.130866Z",
         "note": "listed in the NEAR Intents list of tokenized stocks; the price implied by a dry-run quote matches the stock"
       },
       "quote": {
-        "amount_in_usd": 8217.25,
-        "amount_out_usd": 8182.19,
-        "amount_out": "54.87339211278944659",
-        "cost_pct": 0.427,
+        "amount_in_usd": 8215.53,
+        "amount_out_usd": 8170.68,
+        "amount_out": "54.659210526450571399",
+        "cost_pct": 0.546,
         "time_estimate_s": 12.0,
-        "quoted_at": "2026-11-29T10:27:19.623968Z",
-        "correlation_id": "bc1a6882-b31b-40d7-af34-d1c295f935cb",
+        "quoted_at": "2026-11-30T10:28:59.777469Z",
+        "correlation_id": "4c56f361-1aa6-4d20-8e3c-c09524d7adb3",
         "error": null
       }
     }
@@ -298,7 +298,7 @@
   "benchmark": "SPY",
   "benchmark_start_close": 758.39,
   "benchmark_start_date": "2026-11-10",
-  "updated_at": "2026-11-29T10:26:55.336418Z",
+  "updated_at": "2026-11-30T10:28:35.658871Z",
   "notes": [
     "Simulation: pretend money, real closing prices. No money moves; nothing is traded.",
     "Basket and decisions are computed by code from the latest sealed report; each decision is fingerprinted on NEAR testnet so it cannot be changed afterwards.",
