@@ -2840,90 +2840,8 @@
       "chain": null
     }
   ],
-  "updated_at": "2026-12-01T04:32:52.567554Z",
+  "updated_at": "2026-12-01T06:33:20.711832Z",
   "checks": [
-    {
-      "id": "deb6b7eab9",
-      "at": "2026-11-27T01:03:52.109275Z",
-      "mode": "shadow",
-      "triggers": [],
-      "action": "none",
-      "ticker": "",
-      "usd": 0.0,
-      "summary": "No trigger: no new report, no sharp move, no review due. The agent was not called.",
-      "what_changed": "",
-      "proposal_id": null,
-      "model": null,
-      "cost_usd": 0.0,
-      "notes": [],
-      "sha256": "aa7d1e25851930438db65f485c522dd83da55f2b8c0ed5ab7ada2589146f5df7",
-      "correction": null
-    },
-    {
-      "id": "efbbd15e75",
-      "at": "2026-11-27T01:03:54.263620Z",
-      "mode": "live",
-      "triggers": [],
-      "action": "none",
-      "ticker": "",
-      "usd": 0.0,
-      "summary": "No trigger: no new report, no sharp move, no review due. The agent was not called.",
-      "what_changed": "",
-      "proposal_id": null,
-      "model": null,
-      "cost_usd": 0.0,
-      "notes": [],
-      "sha256": "51716ebf683e654e21a4368ca3d979610b161585166e643a3979639eedafb754",
-      "correction": null
-    },
-    {
-      "id": "1c03406f1c",
-      "at": "2026-11-27T02:03:59.620860Z",
-      "mode": "shadow",
-      "triggers": [
-        {
-          "kind": "review",
-          "ticker": "",
-          "topic": "",
-          "detail": "routine review"
-        }
-      ],
-      "action": "hold",
-      "ticker": "",
-      "usd": 0.0,
-      "summary": "Every holding's latest report is still 'strong', so no sell reason applies, and I do not sell on small moves the evidence does not explain. I am not adding either: all reports are below 50% confidence, and the two newest are weaker (35.9% for mixture of experts, 38.1% for AI agents). Quotes sit 2.5-4.5% above the last close, while prices are rising, which would mean chasing. AAPL's 6G report is only 'early', so it cannot be bought. I keep the $6,550 in cash until a more confident report or an unexplained dip in a well-supported holding gives a clearer reason to act.",
-      "what_changed": "This is a routine review with no new trigger. Every holding rose a little since my last look: INTC $56.18, MRVL $136.65, MSFT $500.59, META $621.38, NVDA $153.10. All are still 2-8% below what I paid. The newest reports (mixture of experts on 2026-11-25, AI agents on 2026-11-24) bring no news that changes the picture for any holding, and the evidence does not explain these small daily moves.",
-      "proposal_id": "7233cb4305",
-      "model": "claude_opus_5_5",
-      "cost_usd": 0.071932,
-      "notes": [],
-      "sha256": "59c772b78cca9996f0e860cc066f121839c3eb551af8e97bb5df23155be5f4c2",
-      "correction": null
-    },
-    {
-      "id": "2e751ea5e8",
-      "at": "2026-11-27T02:04:25.408160Z",
-      "mode": "live",
-      "triggers": [
-        {
-          "kind": "review",
-          "ticker": "",
-          "topic": "",
-          "detail": "routine review"
-        }
-      ],
-      "action": "hold",
-      "ticker": "",
-      "usd": 0.0,
-      "summary": "No sale reason applies. The INTC report has not weakened and still reads 'strong', and no finding points to a problem at Intel. Rotation is not justified because no candidate is better supported on both verdict and confidence: MRVL and META match INTC at 'strong' and 49.6%, and AAPL is weaker at 'early' and 37.7%. Confidence of 49.6% is below 70%, so the evidence is thin, but that gives no reason to swap into an equally thin candidate. Quoted prices sit 2-4% above stale closes (INTC $56.65 vs $54.47), so a sale-and-rebuy would also lose to the spread and quote costs.",
-      "what_changed": "This is a routine review with no new report and no sharp move. INTC is at $56.18 (read 2026-11-27), below its $59.29 cost per share (-5.25%) and up 2.1% since the last look. The HBM report from 2026-11-10 is unchanged: 'strong', score 80, confidence 49.6%.",
-      "proposal_id": "6326b0e921",
-      "model": "claude_opus_5_5",
-      "cost_usd": 0.04544,
-      "notes": [],
-      "sha256": "05fcaf031c2c1d3f2c622d5ac73e013929bbb36dd278a4407508fe377e56d12d",
-      "correction": null
-    },
     {
       "id": "e1be0828d6",
       "at": "2026-11-27T03:05:15.507853Z",
@@ -6325,6 +6243,74 @@
       "notes": [],
       "sha256": "26e030839f8cc39664cc9a9d5fcf160c1fe375c60c7875ba589c6b1c5dd66c23",
       "correction": null
+    },
+    {
+      "id": "9715af89cc",
+      "at": "2026-12-01T05:33:10.815914Z",
+      "mode": "shadow",
+      "triggers": [],
+      "action": "none",
+      "ticker": "",
+      "usd": 0.0,
+      "summary": "No trigger: no new report, no sharp move, no review due. The agent was not called.",
+      "what_changed": "",
+      "proposal_id": null,
+      "model": null,
+      "cost_usd": 0.0,
+      "notes": [],
+      "sha256": "d669133024ef0267568f2de6aa2eef7972d5db2b1135f10cb5fb260b88a64829",
+      "correction": null
+    },
+    {
+      "id": "cad241b530",
+      "at": "2026-12-01T05:33:13.001403Z",
+      "mode": "live",
+      "triggers": [],
+      "action": "none",
+      "ticker": "",
+      "usd": 0.0,
+      "summary": "No trigger: no new report, no sharp move, no review due. The agent was not called.",
+      "what_changed": "",
+      "proposal_id": null,
+      "model": null,
+      "cost_usd": 0.0,
+      "notes": [],
+      "sha256": "a28f08bb0cff3e80b0060c3680d429f8a69c17bec39bfbdae0c5276e6baa3df6",
+      "correction": null
+    },
+    {
+      "id": "62891f9f6b",
+      "at": "2026-12-01T06:33:18.454913Z",
+      "mode": "shadow",
+      "triggers": [],
+      "action": "none",
+      "ticker": "",
+      "usd": 0.0,
+      "summary": "No trigger: no new report, no sharp move, no review due. The agent was not called.",
+      "what_changed": "",
+      "proposal_id": null,
+      "model": null,
+      "cost_usd": 0.0,
+      "notes": [],
+      "sha256": "63523f51e55ae97371105da5ab223b632d03fb06f290253ac2048f4d926ce6df",
+      "correction": null
+    },
+    {
+      "id": "4f3a5105ba",
+      "at": "2026-12-01T06:33:20.632215Z",
+      "mode": "live",
+      "triggers": [],
+      "action": "none",
+      "ticker": "",
+      "usd": 0.0,
+      "summary": "No trigger: no new report, no sharp move, no review due. The agent was not called.",
+      "what_changed": "",
+      "proposal_id": null,
+      "model": null,
+      "cost_usd": 0.0,
+      "notes": [],
+      "sha256": "bd1d71e3f7a66bc1945cae8bca8ac0ec63c1d94162040dda1560e43a20be959f",
+      "correction": null
     }
   ],
   "seen_runs": {
@@ -6360,70 +6346,70 @@
   },
   "holding_prices": {
     "INTC": {
-      "price": 59.7763,
-      "at": "2026-12-01T04:31:57.678028+00:00",
+      "price": 58.9624,
+      "at": "2026-12-01T06:33:18.454913+00:00",
       "cost_per_share": 59.2103,
-      "gain_pct": 0.96,
+      "gain_pct": -0.42,
       "seen_price": 59.7763,
       "seen_at": "2026-12-01T04:31:57.678028+00:00",
-      "since_seen_pct": 0.0
+      "since_seen_pct": -1.36
     },
     "live:INTC": {
-      "price": 59.7763,
-      "at": "2026-12-01T04:32:20.766883+00:00",
+      "price": 58.9624,
+      "at": "2026-12-01T06:33:20.632215+00:00",
       "cost_per_share": 59.2948,
-      "gain_pct": 0.81,
+      "gain_pct": -0.56,
       "seen_price": 59.7763,
       "seen_at": "2026-12-01T04:32:20.766883+00:00",
-      "since_seen_pct": 0.0
+      "since_seen_pct": -1.36
     },
     "MSFT": {
-      "price": 489.7895,
-      "at": "2026-12-01T04:31:57.678028+00:00",
+      "price": 489.0663,
+      "at": "2026-12-01T06:33:18.454913+00:00",
       "cost_per_share": 526.4959,
-      "gain_pct": -6.97,
+      "gain_pct": -7.11,
       "seen_price": 489.7895,
       "seen_at": "2026-12-01T04:31:57.678028+00:00",
-      "since_seen_pct": 0.0
+      "since_seen_pct": -0.15
     },
     "META": {
-      "price": 635.4129,
-      "at": "2026-12-01T04:31:57.678028+00:00",
+      "price": 633.1605,
+      "at": "2026-12-01T06:33:18.454913+00:00",
       "cost_per_share": 633.9964,
-      "gain_pct": 0.22,
+      "gain_pct": -0.13,
       "seen_price": 635.4129,
       "seen_at": "2026-12-01T04:31:57.678028+00:00",
-      "since_seen_pct": 0.0
+      "since_seen_pct": -0.35
     },
     "MRVL": {
-      "price": 148.9583,
-      "at": "2026-12-01T04:31:57.678028+00:00",
+      "price": 146.1282,
+      "at": "2026-12-01T06:33:18.454913+00:00",
       "cost_per_share": 148.1438,
-      "gain_pct": 0.55,
+      "gain_pct": -1.36,
       "seen_price": 148.9583,
       "seen_at": "2026-12-01T04:31:57.678028+00:00",
-      "since_seen_pct": 0.0
+      "since_seen_pct": -1.9
     },
     "NVDA": {
-      "price": 154.1126,
-      "at": "2026-12-01T04:31:57.678028+00:00",
+      "price": 152.4237,
+      "at": "2026-12-01T06:33:18.454913+00:00",
       "cost_per_share": 160.7475,
-      "gain_pct": -4.13,
+      "gain_pct": -5.18,
       "seen_price": 154.1126,
       "seen_at": "2026-12-01T04:31:57.678028+00:00",
-      "since_seen_pct": 0.0
+      "since_seen_pct": -1.1
     }
   },
-  "last_check_at": "2026-12-01T04:31:57.678028Z",
-  "last_live_check_at": "2026-12-01T04:32:20.766883Z",
+  "last_check_at": "2026-12-01T06:33:18.454913Z",
+  "last_live_check_at": "2026-12-01T06:33:20.632215Z",
   "last_review_at": "2026-12-01T04:31:57.678028Z",
   "last_live_review_at": "2026-12-01T04:32:20.766883Z",
   "private_near": 3.0266,
-  "private_checked_at": "2026-12-01T04:32:20.756048Z",
+  "private_checked_at": "2026-12-01T06:33:20.619747Z",
   "last_values": {
     "INTCon": {
-      "usd": 44.19,
-      "at": "2026-12-01T04:31:55.632893+00:00"
+      "usd": 43.58,
+      "at": "2026-12-01T06:33:16.365760+00:00"
     }
   },
   "hidden": []
