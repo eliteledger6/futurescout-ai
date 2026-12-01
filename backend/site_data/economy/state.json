@@ -102,20 +102,20 @@
     "report_20261125T141903Z": {
       "run_id": "report_20261125T141903Z",
       "topic": "mixture of experts",
-      "price_near": 0.686,
-      "price_usd": 2.0511,
+      "price_near": 0.621,
+      "price_usd": 2.0493,
       "cost_usd": 0.5547,
-      "basis": "cost to make $0.55 (models and X $0.30, 8 patent searches, NEAR seal) + $1.50 margin, kept in the $2-$3 band = $2.05 = 0.686 NEAR at $2.99",
-      "at": "2026-11-30T03:15:42.854642Z"
+      "basis": "cost to make $0.55 (models and X $0.30, 8 patent searches, NEAR seal) + $1.50 margin, kept in the $2-$3 band = $2.05 = 0.621 NEAR at $3.30",
+      "at": "2026-12-01T03:31:08.159561Z"
     },
     "report_20261124T034047Z": {
       "run_id": "report_20261124T034047Z",
       "topic": "AI agents",
-      "price_near": 0.773,
-      "price_usd": 2.3113,
+      "price_near": 0.7,
+      "price_usd": 2.31,
       "cost_usd": 0.809,
-      "basis": "cost to make $0.81 (models and X $0.56, 8 patent searches, NEAR seal) + $1.50 margin, kept in the $2-$3 band = $2.31 = 0.773 NEAR at $2.99",
-      "at": "2026-11-30T03:15:42.854642Z"
+      "basis": "cost to make $0.81 (models and X $0.56, 8 patent searches, NEAR seal) + $1.50 margin, kept in the $2-$3 band = $2.31 = 0.7 NEAR at $3.30",
+      "at": "2026-12-01T03:31:08.159561Z"
     }
   },
   "purchases": [
