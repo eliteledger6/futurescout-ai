@@ -23,7 +23,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-11-30T10:29:05.478100Z",
+        "checked_at": "2026-12-01T10:30:19.834085Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -34,8 +34,8 @@
       "tier": "medium",
       "shares": 22.2518464146821,
       "cost_usd": 3304.529682490508,
-      "last_close": 140.54,
-      "last_date": "2026-11-27",
+      "last_close": 144.93,
+      "last_date": "2026-11-30",
       "timing_risk": "subdued",
       "why": "Company Scout: 2 patent(s), 1 filing(s); mid by revenue",
       "route": {
@@ -43,18 +43,18 @@
         "symbol": "MRVLon",
         "asset_id": "nep141:bnb-0x1501ec83ffef405b4331cc4f73277a40fb0c627d.omdep.near",
         "blockchain": "BNB Chain",
-        "token_price_usd": 146.8985,
-        "checked_at": "2026-11-30T10:29:05.478801Z",
+        "token_price_usd": 149.56,
+        "checked_at": "2026-12-01T10:30:19.834520Z",
         "note": "listed in the NEAR Intents list of tokenized stocks; the price implied by a dry-run quote matches the stock"
       },
       "quote": {
-        "amount_in_usd": 3125.93,
-        "amount_out_usd": 3105.67,
-        "amount_out": "21.278455248780796631",
-        "cost_pct": 0.648,
-        "time_estimate_s": 12.0,
-        "quoted_at": "2026-11-30T10:29:06.156429Z",
-        "correlation_id": "b4c0dc64-3dab-460e-a0ed-0eef78dbc27f",
+        "amount_in_usd": 3223.62,
+        "amount_out_usd": 3205.62,
+        "amount_out": "21.559149189168619157",
+        "cost_pct": 0.558,
+        "time_estimate_s": 10.0,
+        "quoted_at": "2026-12-01T10:30:20.499344Z",
+        "correlation_id": "e7d39291-52c3-4bfc-b68c-f4b5643b8e50",
         "error": null
       }
     },
@@ -64,8 +64,8 @@
       "tier": "low",
       "shares": 58.24058166301724,
       "cost_usd": 3457.7433333333333,
-      "last_close": 57.4,
-      "last_date": "2026-11-27",
+      "last_close": 59.2,
+      "last_date": "2026-11-30",
       "timing_risk": "subdued",
       "why": "Company Scout: 2 patent(s), 1 filing(s); large by revenue",
       "route": {
@@ -73,18 +73,18 @@
         "symbol": "INTCon",
         "asset_id": "nep141:bnb-0xa528caaa2f96090e379d43f90834c75df54d6e74.omdep.near",
         "blockchain": "BNB Chain",
-        "token_price_usd": 58.9329,
-        "checked_at": "2026-11-30T10:29:06.803543Z",
+        "token_price_usd": 60.2891,
+        "checked_at": "2026-12-01T10:30:21.182366Z",
         "note": "listed in the NEAR Intents list of tokenized stocks; the price implied by a dry-run quote matches the stock"
       },
       "quote": {
-        "amount_in_usd": 3341.58,
-        "amount_out_usd": 3317.13,
-        "amount_out": "56.698233611091038928",
-        "cost_pct": 0.732,
+        "amount_in_usd": 3446.41,
+        "amount_out_usd": 3422.03,
+        "amount_out": "57.164532496568920447",
+        "cost_pct": 0.707,
         "time_estimate_s": 12.0,
-        "quoted_at": "2026-11-30T10:29:07.471945Z",
-        "correlation_id": "f67df888-313a-4575-b591-1e649a9493ac",
+        "quoted_at": "2026-12-01T10:30:21.921041Z",
+        "correlation_id": "70f2813a-b04d-4d78-9028-a0c6d180846a",
         "error": null
       }
     }
@@ -986,6 +986,37 @@
       "value_before_usd": 9928.02,
       "sha256": "a71e2fc528da0c80920bb9cbc84ed2fc50af5e5a4176a271863f488f2d72bc01",
       "chain": null
+    },
+    {
+      "at": "2026-12-01T10:29:51.643781Z",
+      "run_id": "6777f9ef-2e58-4355-bf72-bd49b0677d89",
+      "report_date": "2026-11-10",
+      "band": "building",
+      "score": 67.8,
+      "previous_score": 67.8,
+      "confidence_pct": 37.9,
+      "target_invested_pct": 100.0,
+      "tier_targets_usd": {
+        "low": 6753.69,
+        "medium": 3376.85
+      },
+      "staged_tiers": [],
+      "waiting_for_price": [
+        "MU",
+        "SNDK"
+      ],
+      "trades": [],
+      "reasons": [
+        "Why now: price review: 2 company(ies) were waiting for a daily close.",
+        "Verdict band 'building' (score 67.8), confidence 38%. Owner rule: every paper fund is fully invested, so all of the fund goes into the basket.",
+        "Left out for now, no daily close yet (free price plan: 25 lookups a day): MU, SNDK. Reviewed again after the next price update.",
+        "No priced company in the high-risk tier; its share goes to the other tiers.",
+        "No trade: the fund is already close to its targets.",
+        "Each trade pays an assumed 0.3% cost; fills at the latest daily close on or before 2026-12-01."
+      ],
+      "value_before_usd": 10130.54,
+      "sha256": "71a6cf1f74f133cd43ccbccf2d2d9804e9b4e05fcda5068c1f3cf618fa6c6d1d",
+      "chain": null
     }
   ],
   "history": [
@@ -1063,12 +1094,17 @@
       "day": "2026-11-27",
       "value_usd": 9928.02,
       "benchmark_value_usd": 9905.21
+    },
+    {
+      "day": "2026-11-30",
+      "value_usd": 10130.54,
+      "benchmark_value_usd": 9967.77
     }
   ],
   "benchmark": "SPY",
   "benchmark_start_close": 735.29,
   "benchmark_start_date": "2026-11-06",
-  "updated_at": "2026-11-30T10:28:35.658871Z",
+  "updated_at": "2026-12-01T10:29:51.643781Z",
   "notes": [
     "Simulation: pretend money, real closing prices. No money moves; nothing is traded.",
     "Basket and decisions are computed by code from the latest sealed report; each decision is fingerprinted on NEAR testnet so it cannot be changed afterwards.",

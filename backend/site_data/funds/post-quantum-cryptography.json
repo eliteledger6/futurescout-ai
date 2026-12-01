@@ -13,8 +13,8 @@
       "tier": "low",
       "shares": 18.20540914434457,
       "cost_usd": 9925.224957313774,
-      "last_close": 492.85,
-      "last_date": "2026-11-27",
+      "last_close": 487.2,
+      "last_date": "2026-11-30",
       "timing_risk": null,
       "why": "Company Scout: 1 patent(s); large by revenue",
       "route": {
@@ -22,18 +22,18 @@
         "symbol": "MSFTon",
         "asset_id": "nep141:bnb-0x6bfe75d1ad432050ea973c3a3dcd88f02e2444c3.omdep.near",
         "blockchain": "BNB Chain",
-        "token_price_usd": 497.757,
-        "checked_at": "2026-11-30T10:28:41.897944Z",
+        "token_price_usd": 490.4608,
+        "checked_at": "2026-12-01T10:29:58.308330Z",
         "note": "listed in the NEAR Intents list of tokenized stocks; the price implied by a dry-run quote matches the stock"
       },
       "quote": {
-        "amount_in_usd": 8968.63,
-        "amount_out_usd": 8922.78,
-        "amount_out": "17.964490128172805636",
-        "cost_pct": 0.511,
+        "amount_in_usd": 8866.01,
+        "amount_out_usd": 8824.92,
+        "amount_out": "18.033202362395437317",
+        "cost_pct": 0.463,
         "time_estimate_s": 25.0,
-        "quoted_at": "2026-11-30T10:28:42.561535Z",
-        "correlation_id": "73bd1822-fcf2-40ef-bf64-0615af83ae4a",
+        "quoted_at": "2026-12-01T10:29:58.975684Z",
+        "correlation_id": "e145c61e-96e1-427c-922f-420d0344a8b2",
         "error": null
       }
     }
@@ -482,12 +482,17 @@
       "day": "2026-11-27",
       "value_usd": 8972.54,
       "benchmark_value_usd": 9905.21
+    },
+    {
+      "day": "2026-11-30",
+      "value_usd": 8869.68,
+      "benchmark_value_usd": 9967.77
     }
   ],
   "benchmark": "SPY",
   "benchmark_start_close": 735.29,
   "benchmark_start_date": "2026-11-06",
-  "updated_at": "2026-11-30T10:28:35.658871Z",
+  "updated_at": "2026-12-01T10:29:51.643781Z",
   "notes": [
     "Simulation: pretend money, real closing prices. No money moves; nothing is traded.",
     "Basket and decisions are computed by code from the latest sealed report; each decision is fingerprinted on NEAR testnet so it cannot be changed afterwards.",
