@@ -805,3 +805,11 @@ topics:
   evidence:
   - https://openalex.org/W7213403963
   added_on: '2026-12-01'
+- name: physical unclonable function
+  sector: cybersecurity
+  terms:
+  - physical unclonable function
+  found_by: science agent
+  evidence:
+  - https://openalex.org/W7167798145
+  added_on: '2026-12-01'
