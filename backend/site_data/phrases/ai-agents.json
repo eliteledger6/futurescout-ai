@@ -1,81 +1,80 @@
 {
- "made_at": "2026-11-24T03:32:40.231339+00:00",
+ "made_at": "2026-12-01T03:43:22.917322+00:00",
  "basis": {
   "phrases": [
    "AI agents",
    "LLM-based agents",
-   "LLM agents",
-   "agentic AI"
+   "autonomous agents"
   ],
   "checks": [
    {
     "phrase": "AI agents",
     "source": "topic",
-    "matches": 22507,
+    "matches": 23049,
     "sampled": 8,
-    "relevant": 3,
+    "relevant": 6,
     "kept": true,
-    "reason": "the topic name itself (3/8 sampled works on-topic)"
+    "reason": "the topic name itself (6/8 sampled works on-topic)"
    },
    {
     "phrase": "LLM agents",
     "source": "config",
-    "matches": 11336,
-    "sampled": 8,
-    "relevant": 6,
-    "kept": true,
-    "reason": "6/8 sampled works on-topic"
-   },
-   {
-    "phrase": "agentic AI",
-    "source": "config",
-    "matches": 14234,
-    "sampled": 8,
-    "relevant": 6,
-    "kept": true,
-    "reason": "6/8 sampled works on-topic"
-   },
-   {
-    "phrase": "autonomous agents",
-    "source": "ai_suggested",
-    "matches": 8917,
+    "matches": 11627,
     "sampled": 8,
     "relevant": 5,
     "kept": false,
     "reason": "only 5/8 sampled works on-topic (needs 75%)"
    },
    {
-    "phrase": "intelligent agents",
-    "source": "ai_suggested",
-    "matches": 5608,
+    "phrase": "agentic AI",
+    "source": "config",
+    "matches": 14491,
     "sampled": 8,
-    "relevant": 4,
+    "relevant": 5,
     "kept": false,
-    "reason": "only 4/8 sampled works on-topic (needs 75%)"
+    "reason": "only 5/8 sampled works on-topic (needs 75%)"
    },
    {
-    "phrase": "software agents",
+    "phrase": "autonomous agents",
     "source": "ai_suggested",
-    "matches": 1081,
+    "matches": 9068,
     "sampled": 8,
-    "relevant": 4,
+    "relevant": 6,
+    "kept": true,
+    "reason": "6/8 sampled works on-topic"
+   },
+   {
+    "phrase": "intelligent agents",
+    "source": "ai_suggested",
+    "matches": 5726,
+    "sampled": 8,
+    "relevant": 2,
     "kept": false,
-    "reason": "only 4/8 sampled works on-topic (needs 75%)"
+    "reason": "only 2/8 sampled works on-topic (needs 75%)"
    },
    {
     "phrase": "LLM-based agents",
     "source": "ai_suggested",
-    "matches": 3186,
+    "matches": 3228,
     "sampled": 8,
     "relevant": 7,
     "kept": true,
     "reason": "7/8 sampled works on-topic"
+   },
+   {
+    "phrase": "software agents",
+    "source": "ai_suggested",
+    "matches": 1107,
+    "sampled": 8,
+    "relevant": 4,
+    "kept": false,
+    "reason": "only 4/8 sampled works on-topic (needs 75%)"
    }
   ],
   "precision_sampled": 20,
-  "precision_relevant": 11,
-  "precision_pct": 55.0,
+  "precision_relevant": 14,
+  "precision_pct": 70.0,
   "llm_alias": "glm_5_3_flash",
-  "note": "Counted: works whose title or abstract contains any of 'AI agents', 'LLM-based agents', 'LLM agents', 'agentic AI' (singular and plural forms match automatically; a work matching several phrases is counted once). Not counted, because too few sampled works were about this topic: 'autonomous agents', 'intelligent agents', 'software agents'. An AI check of 20 random counted works found 11 (55%) mainly about the topic."
+  "note": "Counted: works whose title or abstract contains any of 'AI agents', 'LLM-based agents', 'autonomous agents' (singular and plural forms match automatically; a work matching several phrases is counted once). Not counted, because too few sampled works were about this topic: 'LLM agents', 'agentic AI', 'intelligent agents', 'software agents'. An AI check of 20 random counted works found 14 (70%) mainly about the topic."
  }
 }
