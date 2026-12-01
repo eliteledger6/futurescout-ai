@@ -2756,44 +2756,92 @@
       "sha256": "9cd7a6bae5ddb02a2ed03c278c2787467388385b3b53653fe48feb503f7e31bf",
       "correction": null,
       "chain": null
+    },
+    {
+      "id": "c807484635",
+      "created_at": "2026-12-01T04:31:57.678028Z",
+      "mode": "shadow",
+      "side": "hold",
+      "topic": "",
+      "ticker": "",
+      "symbol": "",
+      "asset_id": "",
+      "usd": 0.0,
+      "fraction": null,
+      "quantity": null,
+      "rationale": "The new retrieval-augmented generation report rates the topic 'strong' (score 70.7) but at only 37.0% confidence. That is the same verdict and confidence already shown for our MSFT holding, so it is not stronger evidence than what we hold. None of its findings mention Microsoft; they cover practitioner posts and small companies (Progress/Nuclia, Research Solutions, Bridgeline). Current prices: INTC $59.78, MRVL $148.96, MSFT $489.79, META $635.41 and NVDA $154.11. The new report's 37% confidence is well below the 70% 'confident' level and adds nothing new about Microsoft. An add to MSFT is therefore not justified, even though its quote of $494.27 is only 0.29% above the last close and looks acceptable. No holding's report has weakened and no fall is explained by the evidence, so there is no reason to sell. We keep the $6,550 cash rather than buy on thin evidence; holding cash is allowed while confidence across topics stays below 50%.",
+      "risks": [
+        "The RAG report has low confidence (37%), and its findings do not tie the topic's strength to Microsoft specifically.",
+        "MSFT is about 7% below our cost of $526.50 per share; the evidence neither explains nor rules out further weakness.",
+        "A tokenized stock depends on its issuer (Ondo) and is not the share itself."
+      ],
+      "confidence": "low",
+      "model": "claude_opus_5_5",
+      "model_cost_usd": 0.068272,
+      "ref_close": null,
+      "ref_close_date": null,
+      "dry_quote": null,
+      "status": "hold",
+      "quote": null,
+      "deposit_address": null,
+      "deposit_tx": null,
+      "result": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:31:57.678028Z",
+          "status": "hold",
+          "note": "strategy check: new_report"
+        }
+      ],
+      "sha256": "de101c3840c9c1772a462cd9e1b287a378af36efc82c23d95e608f7a70db2c87",
+      "correction": null,
+      "chain": null
+    },
+    {
+      "id": "2413654dff",
+      "created_at": "2026-12-01T04:32:20.766883Z",
+      "mode": "live",
+      "side": "hold",
+      "topic": "",
+      "ticker": "",
+      "symbol": "",
+      "asset_id": "",
+      "usd": 0.0,
+      "fraction": null,
+      "quantity": null,
+      "rationale": "A new report on 'retrieval-augmented generation' rates the topic strong (score 70.7) but at only 37.0% confidence. No candidate from that topic is on the list and none of its findings are in the evidence given, so it does not open a better option than what I hold. The fund has no cash, so the only possible move is a rotation sale. That needs a candidate with both a higher verdict band and higher confidence than the weakest holding. The only holding is INTC, now $59.78 per token against a cost of $59.29 (+0.81%). Its high bandwidth memory report is still strong at 49.6% confidence, and its findings point to tight HBM supply, with nothing signalling a problem for the company. The new report's 37.0% confidence is lower than INTC's, and no candidate clearly beats INTC on both band and confidence, so selling would not be justified and I hold.",
+      "risks": [
+        "A tokenized stock depends on its issuer (Ondo) and is not the share itself.",
+        "INTC's supporting report is below 70% confidence, and most of its findings are unverified X posts.",
+        "All of the fund sits in one holding, so one company dominates until cash is available to diversify."
+      ],
+      "confidence": "medium",
+      "model": "claude_opus_5_5",
+      "model_cost_usd": 0.043148,
+      "ref_close": null,
+      "ref_close_date": null,
+      "dry_quote": null,
+      "status": "hold",
+      "quote": null,
+      "deposit_address": null,
+      "deposit_tx": null,
+      "result": null,
+      "error": null,
+      "history": [
+        {
+          "at": "2026-12-01T04:32:20.766883Z",
+          "status": "hold",
+          "note": "strategy check: new_report"
+        }
+      ],
+      "sha256": "336f9b1a9801018b6c0fc0399d58d83579815618ff0db61fb44089d624f8454b",
+      "correction": null,
+      "chain": null
     }
   ],
-  "updated_at": "2026-12-01T03:31:39.736002Z",
+  "updated_at": "2026-12-01T04:32:52.567554Z",
   "checks": [
-    {
-      "id": "4841f1a808",
-      "at": "2026-11-27T00:03:40.763893Z",
-      "mode": "shadow",
-      "triggers": [],
-      "action": "none",
-      "ticker": "",
-      "usd": 0.0,
-      "summary": "No trigger: no new report, no sharp move, no review due. The agent was not called.",
-      "what_changed": "",
-      "proposal_id": null,
-      "model": null,
-      "cost_usd": 0.0,
-      "notes": [],
-      "sha256": "1f0e4d05f4028d853a61bc101c6e566ab492fb81b17a1eb6fda0cb4b4cf5e697",
-      "correction": null
-    },
-    {
-      "id": "6aba256665",
-      "at": "2026-11-27T00:03:47.020229Z",
-      "mode": "live",
-      "triggers": [],
-      "action": "none",
-      "ticker": "",
-      "usd": 0.0,
-      "summary": "No trigger: no new report, no sharp move, no review due. The agent was not called.",
-      "what_changed": "",
-      "proposal_id": null,
-      "model": null,
-      "cost_usd": 0.0,
-      "notes": [],
-      "sha256": "7498d85554e666bfa68b863b0aed5e0bed04d176f81f4852b51f927f2f0da515",
-      "correction": null
-    },
     {
       "id": "deb6b7eab9",
       "at": "2026-11-27T01:03:52.109275Z",
@@ -6229,6 +6277,54 @@
       "notes": [],
       "sha256": "529f2b8c6b47bfeabaab50b541ff42de866d8be253174d5c2cf8a293d380c122",
       "correction": null
+    },
+    {
+      "id": "191a419d61",
+      "at": "2026-12-01T04:31:57.678028Z",
+      "mode": "shadow",
+      "triggers": [
+        {
+          "kind": "new_report",
+          "ticker": "MSFT",
+          "topic": "retrieval-augmented generation",
+          "detail": "report report_2 for 'retrieval-augmented generation' not yet considered (verdict strong, score 70.7, confidence 37.0%)"
+        }
+      ],
+      "action": "hold",
+      "ticker": "",
+      "usd": 0.0,
+      "summary": "Current prices: INTC $59.78, MRVL $148.96, MSFT $489.79, META $635.41 and NVDA $154.11. The new report's 37% confidence is well below the 70% 'confident' level and adds nothing new about Microsoft. An add to MSFT is therefore not justified, even though its quote of $494.27 is only 0.29% above the last close and looks acceptable. No holding's report has weakened and no fall is explained by the evidence, so there is no reason to sell. We keep the $6,550 cash rather than buy on thin evidence; holding cash is allowed while confidence across topics stays below 50%.",
+      "what_changed": "The new retrieval-augmented generation report rates the topic 'strong' (score 70.7) but at only 37.0% confidence. That is the same verdict and confidence already shown for our MSFT holding, so it is not stronger evidence than what we hold. None of its findings mention Microsoft; they cover practitioner posts and small companies (Progress/Nuclia, Research Solutions, Bridgeline).",
+      "proposal_id": "c807484635",
+      "model": "claude_opus_5_5",
+      "cost_usd": 0.068272,
+      "notes": [],
+      "sha256": "63515d7f40a481bfed08e5ed5017781222472a1787d9fca83e25f1e2f20e7866",
+      "correction": null
+    },
+    {
+      "id": "39366b8f5d",
+      "at": "2026-12-01T04:32:20.766883Z",
+      "mode": "live",
+      "triggers": [
+        {
+          "kind": "new_report",
+          "ticker": "MSFT",
+          "topic": "retrieval-augmented generation",
+          "detail": "report report_2 for 'retrieval-augmented generation' not yet considered (verdict strong, score 70.7, confidence 37.0%)"
+        }
+      ],
+      "action": "hold",
+      "ticker": "",
+      "usd": 0.0,
+      "summary": "The fund has no cash, so the only possible move is a rotation sale. That needs a candidate with both a higher verdict band and higher confidence than the weakest holding. The only holding is INTC, now $59.78 per token against a cost of $59.29 (+0.81%). Its high bandwidth memory report is still strong at 49.6% confidence, and its findings point to tight HBM supply, with nothing signalling a problem for the company. The new report's 37.0% confidence is lower than INTC's, and no candidate clearly beats INTC on both band and confidence, so selling would not be justified and I hold.",
+      "what_changed": "A new report on 'retrieval-augmented generation' rates the topic strong (score 70.7) but at only 37.0% confidence. No candidate from that topic is on the list and none of its findings are in the evidence given, so it does not open a better option than what I hold.",
+      "proposal_id": "2413654dff",
+      "model": "claude_opus_5_5",
+      "cost_usd": 0.043148,
+      "notes": [],
+      "sha256": "26e030839f8cc39664cc9a9d5fcf160c1fe375c60c7875ba589c6b1c5dd66c23",
+      "correction": null
     }
   ],
   "seen_runs": {
@@ -6242,9 +6338,9 @@
     "AI agents": "report_20261124T034047Z",
     "6G": "f0934784-6b57-49fd-a4dc-09d320bbd16e",
     "vision-language-action model": "7a87a2e1-5e88-4679-b03f-a20e042c6497",
-    "live:retrieval-augmented generation": "4a2a3eaa-9841-4174-b38d-0a12e7b52623",
+    "live:retrieval-augmented generation": "report_20261125T013044Z",
     "live:chiplet": "ab3b0896-a403-4181-990f-65bad2f59f13",
-    "retrieval-augmented generation": "4a2a3eaa-9841-4174-b38d-0a12e7b52623",
+    "retrieval-augmented generation": "report_20261125T013044Z",
     "chiplet": "ab3b0896-a403-4181-990f-65bad2f59f13",
     "live:brief:INTC": "17250aa048",
     "mixture of experts": "report_20261125T141903Z",
@@ -6264,70 +6360,70 @@
   },
   "holding_prices": {
     "INTC": {
-      "price": 60.0564,
-      "at": "2026-12-01T03:30:42.089591+00:00",
+      "price": 59.7763,
+      "at": "2026-12-01T04:31:57.678028+00:00",
       "cost_per_share": 59.2103,
-      "gain_pct": 1.43,
-      "seen_price": 60.0564,
-      "seen_at": "2026-12-01T03:30:42.089591+00:00",
+      "gain_pct": 0.96,
+      "seen_price": 59.7763,
+      "seen_at": "2026-12-01T04:31:57.678028+00:00",
       "since_seen_pct": 0.0
     },
     "live:INTC": {
-      "price": 60.0564,
-      "at": "2026-12-01T03:31:08.159561+00:00",
+      "price": 59.7763,
+      "at": "2026-12-01T04:32:20.766883+00:00",
       "cost_per_share": 59.2948,
-      "gain_pct": 1.28,
-      "seen_price": 60.0564,
-      "seen_at": "2026-12-01T03:31:08.159561+00:00",
+      "gain_pct": 0.81,
+      "seen_price": 59.7763,
+      "seen_at": "2026-12-01T04:32:20.766883+00:00",
       "since_seen_pct": 0.0
     },
     "MSFT": {
-      "price": 490.1086,
-      "at": "2026-12-01T03:30:42.089591+00:00",
+      "price": 489.7895,
+      "at": "2026-12-01T04:31:57.678028+00:00",
       "cost_per_share": 526.4959,
-      "gain_pct": -6.91,
-      "seen_price": 490.1086,
-      "seen_at": "2026-12-01T03:30:42.089591+00:00",
+      "gain_pct": -6.97,
+      "seen_price": 489.7895,
+      "seen_at": "2026-12-01T04:31:57.678028+00:00",
       "since_seen_pct": 0.0
     },
     "META": {
-      "price": 636.8212,
-      "at": "2026-12-01T03:30:42.089591+00:00",
+      "price": 635.4129,
+      "at": "2026-12-01T04:31:57.678028+00:00",
       "cost_per_share": 633.9964,
-      "gain_pct": 0.45,
-      "seen_price": 636.8212,
-      "seen_at": "2026-12-01T03:30:42.089591+00:00",
+      "gain_pct": 0.22,
+      "seen_price": 635.4129,
+      "seen_at": "2026-12-01T04:31:57.678028+00:00",
       "since_seen_pct": 0.0
     },
     "MRVL": {
-      "price": 149.388,
-      "at": "2026-12-01T03:30:42.089591+00:00",
+      "price": 148.9583,
+      "at": "2026-12-01T04:31:57.678028+00:00",
       "cost_per_share": 148.1438,
-      "gain_pct": 0.84,
-      "seen_price": 149.388,
-      "seen_at": "2026-12-01T03:30:42.089591+00:00",
+      "gain_pct": 0.55,
+      "seen_price": 148.9583,
+      "seen_at": "2026-12-01T04:31:57.678028+00:00",
       "since_seen_pct": 0.0
     },
     "NVDA": {
-      "price": 154.283,
-      "at": "2026-12-01T03:30:42.089591+00:00",
+      "price": 154.1126,
+      "at": "2026-12-01T04:31:57.678028+00:00",
       "cost_per_share": 160.7475,
-      "gain_pct": -4.02,
-      "seen_price": 154.283,
-      "seen_at": "2026-12-01T03:30:42.089591+00:00",
+      "gain_pct": -4.13,
+      "seen_price": 154.1126,
+      "seen_at": "2026-12-01T04:31:57.678028+00:00",
       "since_seen_pct": 0.0
     }
   },
-  "last_check_at": "2026-12-01T03:30:42.089591Z",
-  "last_live_check_at": "2026-12-01T03:31:08.159561Z",
-  "last_review_at": "2026-12-01T03:30:42.089591Z",
-  "last_live_review_at": "2026-12-01T03:31:08.159561Z",
+  "last_check_at": "2026-12-01T04:31:57.678028Z",
+  "last_live_check_at": "2026-12-01T04:32:20.766883Z",
+  "last_review_at": "2026-12-01T04:31:57.678028Z",
+  "last_live_review_at": "2026-12-01T04:32:20.766883Z",
   "private_near": 3.0266,
-  "private_checked_at": "2026-12-01T03:31:08.149003Z",
+  "private_checked_at": "2026-12-01T04:32:20.756048Z",
   "last_values": {
     "INTCon": {
-      "usd": 44.39,
-      "at": "2026-12-01T03:30:40.057664+00:00"
+      "usd": 44.19,
+      "at": "2026-12-01T04:31:55.632893+00:00"
     }
   },
   "hidden": []
