@@ -813,3 +813,11 @@ topics:
   evidence:
   - https://openalex.org/W7167798145
   added_on: '2026-12-01'
+- name: air-breathing electric propulsion
+  sector: space_comms
+  terms:
+  - air-breathing electric propulsion
+  found_by: science agent
+  evidence:
+  - https://openalex.org/W7160713071
+  added_on: '2026-12-02'
