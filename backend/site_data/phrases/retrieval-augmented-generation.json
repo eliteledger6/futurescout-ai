@@ -1,38 +1,41 @@
 {
- "made_at": "2026-11-25T01:13:46.100256+00:00",
+ "made_at": "2026-12-02T01:33:55.061360+00:00",
  "basis": {
   "phrases": [
    "retrieval-augmented generation",
    "retrieval-augmented LMs",
-   "RAG models"
+   "retrieval augmented language models",
+   "retrieval-enhanced generation",
+   "retrieval augmented generation",
+   "RAG"
   ],
   "checks": [
    {
     "phrase": "retrieval-augmented generation",
     "source": "topic",
-    "matches": 27835,
+    "matches": 28456,
     "sampled": 8,
-    "relevant": 4,
+    "relevant": 6,
     "kept": true,
-    "reason": "the topic name itself (4/8 sampled works on-topic)"
+    "reason": "the topic name itself (6/8 sampled works on-topic)"
    },
    {
     "phrase": "retrieval augmented generation",
     "source": "config",
-    "matches": 27835,
+    "matches": 28456,
     "sampled": 8,
-    "relevant": 4,
-    "kept": false,
-    "reason": "only 4/8 sampled works on-topic (needs 75%)"
+    "relevant": 6,
+    "kept": true,
+    "reason": "6/8 sampled works on-topic"
    },
    {
     "phrase": "RAG",
     "source": "config",
-    "matches": 32446,
+    "matches": 33112,
     "sampled": 8,
-    "relevant": 4,
-    "kept": false,
-    "reason": "only 4/8 sampled works on-topic (needs 75%)"
+    "relevant": 6,
+    "kept": true,
+    "reason": "6/8 sampled works on-topic"
    },
    {
     "phrase": "retrieval-augmented LMs",
@@ -46,35 +49,35 @@
    {
     "phrase": "retrieval augmented language models",
     "source": "ai_suggested",
-    "matches": 265,
-    "sampled": 8,
-    "relevant": 5,
-    "kept": false,
-    "reason": "only 5/8 sampled works on-topic (needs 75%)"
-   },
-   {
-    "phrase": "RAG models",
-    "source": "ai_suggested",
-    "matches": 731,
+    "matches": 273,
     "sampled": 8,
     "relevant": 7,
     "kept": true,
     "reason": "7/8 sampled works on-topic"
    },
    {
+    "phrase": "RAG systems",
+    "source": "ai_suggested",
+    "matches": 4644,
+    "sampled": 8,
+    "relevant": 6,
+    "kept": false,
+    "reason": "6/8 sampled works on-topic (left out: at most 6 phrases)"
+   },
+   {
     "phrase": "retrieval-enhanced generation",
     "source": "ai_suggested",
-    "matches": 124,
+    "matches": 127,
     "sampled": 8,
-    "relevant": 4,
-    "kept": false,
-    "reason": "only 4/8 sampled works on-topic (needs 75%)"
+    "relevant": 7,
+    "kept": true,
+    "reason": "7/8 sampled works on-topic"
    }
   ],
   "precision_sampled": 20,
-  "precision_relevant": 15,
-  "precision_pct": 75.0,
+  "precision_relevant": 13,
+  "precision_pct": 65.0,
   "llm_alias": "glm_5_3_flash",
-  "note": "Counted: works whose title or abstract contains any of 'retrieval-augmented generation', 'retrieval-augmented LMs', 'RAG models' (singular and plural forms match automatically; a work matching several phrases is counted once). Not counted, because too few sampled works were about this topic: 'retrieval augmented generation', 'RAG', 'retrieval augmented language models', 'retrieval-enhanced generation'. An AI check of 20 random counted works found 15 (75%) mainly about the topic."
+  "note": "Counted: works whose title or abstract contains any of 'retrieval-augmented generation', 'retrieval-augmented LMs', 'retrieval augmented language models', 'retrieval-enhanced generation', 'retrieval augmented generation', 'RAG' (singular and plural forms match automatically; a work matching several phrases is counted once). Not counted, because too few sampled works were about this topic: 'RAG systems'. An AI check of 20 random counted works found 13 (65%) mainly about the topic."
  }
 }

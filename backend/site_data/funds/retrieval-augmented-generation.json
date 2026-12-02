@@ -13,8 +13,8 @@
       "tier": "low",
       "shares": 4.328759306082316,
       "cost_usd": 2267.1282256733443,
-      "last_close": 487.2,
-      "last_date": "2026-11-30",
+      "last_close": 475.46,
+      "last_date": "2026-12-01",
       "timing_risk": "moderate",
       "why": "Company Scout: 1 patent(s), 4 filing(s); large by revenue",
       "route": {
@@ -22,18 +22,18 @@
         "symbol": "MSFTon",
         "asset_id": "nep141:bnb-0x6bfe75d1ad432050ea973c3a3dcd88f02e2444c3.omdep.near",
         "blockchain": "BNB Chain",
-        "token_price_usd": 490.3609,
-        "checked_at": "2026-12-01T10:30:07.964345Z",
+        "token_price_usd": 479.9123,
+        "checked_at": "2026-12-02T01:40:37.307672Z",
         "note": "listed in the NEAR Intents list of tokenized stocks; the price implied by a dry-run quote matches the stock"
       },
       "quote": {
-        "amount_in_usd": 2108.1,
-        "amount_out_usd": 2098.35,
-        "amount_out": "4.287852531689788922",
-        "cost_pct": 0.462,
+        "amount_in_usd": 2057.29,
+        "amount_out_usd": 2047.34,
+        "amount_out": "4.27321735408156272",
+        "cost_pct": 0.484,
         "time_estimate_s": 25.0,
-        "quoted_at": "2026-12-01T10:30:08.624440Z",
-        "correlation_id": "0b14ad9e-f29c-48fe-af24-c1cc3aab92ee",
+        "quoted_at": "2026-12-02T01:40:39.396955Z",
+        "correlation_id": "5bf2cd70-9190-4346-b215-57ab9f41385a",
         "error": null
       }
     },
@@ -53,7 +53,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-12-01T10:30:09.303597Z",
+        "checked_at": "2026-12-02T01:40:40.065607Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -74,7 +74,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-12-01T10:30:09.303871Z",
+        "checked_at": "2026-12-02T01:40:40.065914Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -85,8 +85,8 @@
       "tier": "low",
       "shares": 9.577222271644477,
       "cost_usd": 2153.1511111111113,
-      "last_close": 224.82,
-      "last_date": "2026-11-24",
+      "last_close": 233.86,
+      "last_date": "2026-12-01",
       "timing_risk": "moderate",
       "why": "Company Scout: 1 patent(s), 2 filing(s); large by revenue",
       "route": {
@@ -95,7 +95,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-12-01T10:30:09.304035Z",
+        "checked_at": "2026-12-02T01:40:40.066074Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -442,12 +442,17 @@
       "day": "2026-11-30",
       "value_usd": 9790.1,
       "benchmark_value_usd": 9773.31
+    },
+    {
+      "day": "2026-12-01",
+      "value_usd": 9825.86,
+      "benchmark_value_usd": 9773.31
     }
   ],
   "benchmark": "SPY",
   "benchmark_start_close": 749.92,
   "benchmark_start_date": "2026-11-10",
-  "updated_at": "2026-12-01T10:29:51.643781Z",
+  "updated_at": "2026-12-02T01:40:32.831815Z",
   "notes": [
     "Simulation: pretend money, real closing prices. No money moves; nothing is traded.",
     "Basket and decisions are computed by code from the latest sealed report; each decision is fingerprinted on NEAR testnet so it cannot be changed afterwards.",
