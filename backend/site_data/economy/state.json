@@ -102,11 +102,11 @@
     "report_20261125T141903Z": {
       "run_id": "report_20261125T141903Z",
       "topic": "mixture of experts",
-      "price_near": 0.623,
-      "price_usd": 2.0497,
+      "price_near": 0.655,
+      "price_usd": 2.0501,
       "cost_usd": 0.5547,
-      "basis": "cost to make $0.55 (models and X $0.30, 8 patent searches, NEAR seal) + $1.50 margin, kept in the $2-$3 band = $2.05 = 0.623 NEAR at $3.29",
-      "at": "2026-12-01T04:32:20.766883Z"
+      "basis": "cost to make $0.55 (models and X $0.30, 8 patent searches, NEAR seal) + $1.50 margin, kept in the $2-$3 band = $2.05 = 0.655 NEAR at $3.13",
+      "at": "2026-12-02T04:38:38.702857Z"
     },
     "report_20261124T034047Z": {
       "run_id": "report_20261124T034047Z",
@@ -120,11 +120,11 @@
     "report_20261125T013044Z": {
       "run_id": "report_20261125T013044Z",
       "topic": "retrieval-augmented generation",
-      "price_near": 0.657,
-      "price_usd": 2.1615,
+      "price_near": 0.69,
+      "price_usd": 2.1597,
       "cost_usd": 0.6627,
-      "basis": "cost to make $0.66 (models and X $0.41, 8 patent searches, NEAR seal) + $1.50 margin, kept in the $2-$3 band = $2.16 = 0.657 NEAR at $3.29",
-      "at": "2026-12-01T04:32:20.766883Z"
+      "basis": "cost to make $0.66 (models and X $0.41, 8 patent searches, NEAR seal) + $1.50 margin, kept in the $2-$3 band = $2.16 = 0.69 NEAR at $3.13",
+      "at": "2026-12-02T04:38:38.702857Z"
     }
   },
   "purchases": [
