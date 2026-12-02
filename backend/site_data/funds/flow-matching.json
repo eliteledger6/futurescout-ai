@@ -13,8 +13,8 @@
       "tier": "low",
       "shares": 8.900915014063445,
       "cost_usd": 5000.0,
-      "last_close": 572.28,
-      "last_date": "2026-11-30",
+      "last_close": 590.01,
+      "last_date": "2026-12-01",
       "timing_risk": null,
       "why": "Company Scout: 1 filing(s); large by revenue; FALLBACK: no company in this report has patents or papers, so its own SEC filings are the evidence",
       "route": {
@@ -23,7 +23,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-12-01T10:29:58.305447Z",
+        "checked_at": "2026-12-02T10:31:45.531677Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -34,8 +34,8 @@
       "tier": "low",
       "shares": 401.4612060426154,
       "cost_usd": 4970.089730807579,
-      "last_close": 12.42,
-      "last_date": "2026-11-30",
+      "last_close": 12.28,
+      "last_date": "2026-12-01",
       "timing_risk": null,
       "why": "Company Scout: 1 filing(s); large by revenue; FALLBACK: no company in this report has patents or papers, so its own SEC filings are the evidence",
       "route": {
@@ -44,7 +44,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-12-01T10:29:58.305753Z",
+        "checked_at": "2026-12-02T10:31:45.531994Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -139,12 +139,17 @@
       "day": "2026-11-30",
       "value_usd": 10079.97,
       "benchmark_value_usd": 10226.32
+    },
+    {
+      "day": "2026-12-01",
+      "value_usd": 10181.57,
+      "benchmark_value_usd": 10311.85
     }
   ],
   "benchmark": "SPY",
   "benchmark_start_close": 716.7,
   "benchmark_start_date": "2026-11-25",
-  "updated_at": "2026-12-01T10:29:51.643781Z",
+  "updated_at": "2026-12-02T10:31:34.686484Z",
   "notes": [
     "Simulation: pretend money, real closing prices. No money moves; nothing is traded.",
     "Basket and decisions are computed by code from the latest sealed report; each decision carries its own fingerprint (the report it is based on is sealed on NEAR).",

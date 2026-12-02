@@ -22,18 +22,18 @@
         "symbol": "MSFTon",
         "asset_id": "nep141:bnb-0x6bfe75d1ad432050ea973c3a3dcd88f02e2444c3.omdep.near",
         "blockchain": "BNB Chain",
-        "token_price_usd": 479.9216,
-        "checked_at": "2026-12-02T01:44:53.179525Z",
+        "token_price_usd": 482.0032,
+        "checked_at": "2026-12-02T10:31:52.546248Z",
         "note": "listed in the NEAR Intents list of tokenized stocks; the price implied by a dry-run quote matches the stock"
       },
       "quote": {
-        "amount_in_usd": 2057.29,
-        "amount_out_usd": 2047.61,
-        "amount_out": "4.273906933465738198",
-        "cost_pct": 0.471,
+        "amount_in_usd": 2057.17,
+        "amount_out_usd": 2047.7,
+        "amount_out": "4.263601310381922618",
+        "cost_pct": 0.46,
         "time_estimate_s": 25.0,
-        "quoted_at": "2026-12-02T01:44:55.291193Z",
-        "correlation_id": "6c1ff4fa-e7f2-43c1-b60e-145b465e516c",
+        "quoted_at": "2026-12-02T10:31:53.189732Z",
+        "correlation_id": "0c4ffc97-a156-41f1-9b3f-e53707268892",
         "error": null
       }
     },
@@ -53,7 +53,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-12-02T01:44:55.946378Z",
+        "checked_at": "2026-12-02T10:31:53.858036Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -74,7 +74,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-12-02T01:44:55.946661Z",
+        "checked_at": "2026-12-02T10:31:53.858355Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -95,7 +95,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-12-02T01:44:55.946859Z",
+        "checked_at": "2026-12-02T10:31:53.858592Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -446,13 +446,13 @@
     {
       "day": "2026-12-01",
       "value_usd": 9825.86,
-      "benchmark_value_usd": 9773.31
+      "benchmark_value_usd": 9855.05
     }
   ],
   "benchmark": "SPY",
   "benchmark_start_close": 749.92,
   "benchmark_start_date": "2026-11-10",
-  "updated_at": "2026-12-02T01:44:48.978574Z",
+  "updated_at": "2026-12-02T10:31:34.686484Z",
   "notes": [
     "Simulation: pretend money, real closing prices. No money moves; nothing is traded.",
     "Basket and decisions are computed by code from the latest sealed report; each decision is fingerprinted on NEAR testnet so it cannot be changed afterwards.",

@@ -23,7 +23,7 @@
         "asset_id": null,
         "blockchain": null,
         "token_price_usd": null,
-        "checked_at": "2026-12-01T10:30:25.204257Z",
+        "checked_at": "2026-12-02T10:32:09.709003Z",
         "note": "no tokenized version in the public NEAR Intents token lists"
       },
       "quote": null
@@ -34,8 +34,8 @@
       "tier": "low",
       "shares": 30.61574430796431,
       "cost_usd": 5170.693056172092,
-      "last_close": 152.55,
-      "last_date": "2026-11-30",
+      "last_close": 156.67,
+      "last_date": "2026-12-01",
       "timing_risk": null,
       "why": "Company Scout: 1 paper(s); large by revenue",
       "route": {
@@ -43,18 +43,18 @@
         "symbol": "NVDAon",
         "asset_id": "nep141:bnb-0xa9ee28c80f960b889dfbd1902055218cba016f75.omdep.near",
         "blockchain": "BNB Chain",
-        "token_price_usd": 157.6731,
-        "checked_at": "2026-12-01T10:30:25.204711Z",
+        "token_price_usd": 154.258,
+        "checked_at": "2026-12-02T10:32:09.709433Z",
         "note": "listed in the NEAR Intents list of tokenized stocks; the price implied by a dry-run quote matches the stock"
       },
       "quote": {
-        "amount_in_usd": 4668.5,
-        "amount_out_usd": 4642.32,
-        "amount_out": "29.609130014831227441",
-        "cost_pct": 0.561,
-        "time_estimate_s": 12.0,
-        "quoted_at": "2026-12-01T10:30:25.854756Z",
-        "correlation_id": "01afe313-279c-4fe9-b162-35f929b47c39",
+        "amount_in_usd": 4794.28,
+        "amount_out_usd": 4763.47,
+        "amount_out": "31.08075692949436506",
+        "cost_pct": 0.643,
+        "time_estimate_s": 10.0,
+        "quoted_at": "2026-12-02T10:32:10.353421Z",
+        "correlation_id": "52e5c3ed-9035-44c5-add6-8af40e872198",
         "error": null
       }
     }
@@ -459,12 +459,17 @@
       "day": "2026-11-30",
       "value_usd": 9872.24,
       "benchmark_value_usd": 9967.77
+    },
+    {
+      "day": "2026-12-01",
+      "value_usd": 9998.38,
+      "benchmark_value_usd": 10051.14
     }
   ],
   "benchmark": "SPY",
   "benchmark_start_close": 735.29,
   "benchmark_start_date": "2026-11-06",
-  "updated_at": "2026-12-01T10:29:51.643781Z",
+  "updated_at": "2026-12-02T10:31:34.686484Z",
   "notes": [
     "Simulation: pretend money, real closing prices. No money moves; nothing is traded.",
     "Basket and decisions are computed by code from the latest sealed report; each decision is fingerprinted on NEAR testnet so it cannot be changed afterwards.",
